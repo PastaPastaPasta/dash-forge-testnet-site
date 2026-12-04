@@ -12264,7 +12264,7 @@ Apache-2.0: https://www.apache.org/licenses/license-2.0
 
 --------------------------------------------------------------------------------
 
-ws 8.22.0 (MIT)
+ws 8.23.1 (MIT)
 https://github.com/websockets/ws
 
 Copyright (c) 2011 Einar Otto Stangvik <einaros@gmail.com>
