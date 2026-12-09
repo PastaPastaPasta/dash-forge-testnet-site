@@ -1878,7 +1878,7 @@ THE SOFTWARE.
 
 --------------------------------------------------------------------------------
 
-@libp2p/noise 17.0.9 (Apache-2.0 OR MIT)
+@libp2p/noise 17.0.10 (Apache-2.0 OR MIT)
 https://github.com/libp2p/js-libp2p/tree/main/packages/connection-encrypter-noise#readme
 
 [LICENSE-APACHE of https://github.com/libp2p/js-libp2p]
@@ -2802,7 +2802,7 @@ THE SOFTWARE.
 
 --------------------------------------------------------------------------------
 
-@libp2p/peer-store 12.0.34 (Apache-2.0 OR MIT)
+@libp2p/peer-store 12.0.35 (Apache-2.0 OR MIT)
 https://github.com/libp2p/js-libp2p/tree/main/packages/peer-store#readme
 
 [LICENSE-APACHE of https://github.com/libp2p/js-libp2p]
@@ -3495,7 +3495,7 @@ THE SOFTWARE.
 
 --------------------------------------------------------------------------------
 
-@libp2p/websockets 10.1.27 (Apache-2.0 OR MIT)
+@libp2p/websockets 10.1.28 (Apache-2.0 OR MIT)
 https://github.com/libp2p/js-libp2p/tree/main/packages/transport-websockets#readme
 
 [LICENSE-APACHE of https://github.com/libp2p/js-libp2p]
@@ -3726,7 +3726,7 @@ THE SOFTWARE.
 
 --------------------------------------------------------------------------------
 
-@libp2p/webtransport 6.0.46 (Apache-2.0 OR MIT)
+@libp2p/webtransport 6.0.47 (Apache-2.0 OR MIT)
 https://github.com/libp2p/js-libp2p/tree/main/packages/transport-webtransport#readme
 
 [LICENSE-APACHE of https://github.com/libp2p/js-libp2p]
@@ -8606,7 +8606,7 @@ THE SOFTWARE.
 
 --------------------------------------------------------------------------------
 
-libp2p 3.5.3 (Apache-2.0 OR MIT)
+libp2p 3.5.4 (Apache-2.0 OR MIT)
 https://github.com/libp2p/js-libp2p/tree/main/packages/libp2p#readme
 
 [LICENSE-APACHE of https://github.com/libp2p/js-libp2p]
