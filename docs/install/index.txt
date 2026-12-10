@@ -1,11 +1,11 @@
-2:I[168030132,["7202","static/chunks/7202-918ece5f09cfc949.js","2685","static/chunks/2685-a09054e107dbbbdb.js","7329","static/chunks/7329-bcfdbcbe7447e0e7.js","3229","static/chunks/3229-620b5fc8596a0fb5.js","3443","static/chunks/3443-ac17925cf21d34f5.js","7596","static/chunks/7596-504c4de850b32d11.js","493","static/chunks/493-112b70e153447f93.js","4530","static/chunks/4530-8e5952ef4d0f5328.js","7311","static/chunks/7311-ea46deb84ecb8011.js","4964","static/chunks/4964-662b515d40ca0e6b.js","2180","static/chunks/2180-f3aa3222106dc50e.js","5538","static/chunks/5538-c6e8d49b2f9bbb52.js","379","static/chunks/379-431bc2ed990d9f17.js","5149","static/chunks/5149-6e59596584ea4600.js","121","static/chunks/app/docs/%5Bslug%5D/page-a439aba029bf6ce0.js"],"DocsView"]
+2:I[168030132,["7202","static/chunks/7202-918ece5f09cfc949.js","2685","static/chunks/2685-a09054e107dbbbdb.js","7329","static/chunks/7329-bcfdbcbe7447e0e7.js","3229","static/chunks/3229-620b5fc8596a0fb5.js","3443","static/chunks/3443-ac17925cf21d34f5.js","7596","static/chunks/7596-504c4de850b32d11.js","493","static/chunks/493-112b70e153447f93.js","4530","static/chunks/4530-cc55421c77e51676.js","7311","static/chunks/7311-ff32c6649a4ae630.js","4964","static/chunks/4964-662b515d40ca0e6b.js","2180","static/chunks/2180-f3aa3222106dc50e.js","5538","static/chunks/5538-92cd9fcb4f0acc6c.js","379","static/chunks/379-431bc2ed990d9f17.js","5149","static/chunks/5149-6e59596584ea4600.js","121","static/chunks/app/docs/%5Bslug%5D/page-a439aba029bf6ce0.js"],"DocsView"]
 4:I[221834839,[],""]
 6:I[210298771,[],""]
-8:I[742265555,["7202","static/chunks/7202-918ece5f09cfc949.js","2685","static/chunks/2685-a09054e107dbbbdb.js","7329","static/chunks/7329-bcfdbcbe7447e0e7.js","493","static/chunks/493-112b70e153447f93.js","4530","static/chunks/4530-8e5952ef4d0f5328.js","7311","static/chunks/7311-ea46deb84ecb8011.js","1976","static/chunks/1976-5bd07dff06cd1dcb.js","2254","static/chunks/2254-617da35a03eabf0b.js","3185","static/chunks/app/layout-d1f11c10f540deb1.js"],"Providers"]
-9:I[460038278,["7202","static/chunks/7202-918ece5f09cfc949.js","2685","static/chunks/2685-a09054e107dbbbdb.js","3229","static/chunks/3229-620b5fc8596a0fb5.js","493","static/chunks/493-112b70e153447f93.js","4964","static/chunks/4964-662b515d40ca0e6b.js","7601","static/chunks/app/error-015c56f8312212ba.js"],"default"]
-b:I[610465538,["7202","static/chunks/7202-918ece5f09cfc949.js","2685","static/chunks/2685-a09054e107dbbbdb.js","7329","static/chunks/7329-bcfdbcbe7447e0e7.js","3229","static/chunks/3229-620b5fc8596a0fb5.js","3443","static/chunks/3443-ac17925cf21d34f5.js","7596","static/chunks/7596-504c4de850b32d11.js","493","static/chunks/493-112b70e153447f93.js","4530","static/chunks/4530-8e5952ef4d0f5328.js","7311","static/chunks/7311-ea46deb84ecb8011.js","4964","static/chunks/4964-662b515d40ca0e6b.js","2180","static/chunks/2180-f3aa3222106dc50e.js","5538","static/chunks/5538-c6e8d49b2f9bbb52.js","9160","static/chunks/app/not-found-b60ab80ddf959a7f.js"],"AppShell"]
-c:I[10717286,["7202","static/chunks/7202-918ece5f09cfc949.js","2685","static/chunks/2685-a09054e107dbbbdb.js","7329","static/chunks/7329-bcfdbcbe7447e0e7.js","3229","static/chunks/3229-620b5fc8596a0fb5.js","3443","static/chunks/3443-ac17925cf21d34f5.js","7596","static/chunks/7596-504c4de850b32d11.js","493","static/chunks/493-112b70e153447f93.js","4530","static/chunks/4530-8e5952ef4d0f5328.js","7311","static/chunks/7311-ea46deb84ecb8011.js","4964","static/chunks/4964-662b515d40ca0e6b.js","2180","static/chunks/2180-f3aa3222106dc50e.js","5538","static/chunks/5538-c6e8d49b2f9bbb52.js","9160","static/chunks/app/not-found-b60ab80ddf959a7f.js"],"default"]
-3:T3c71,> **Current release: [v0.3.2](https://github.com/PastaPastaPasta/dash-forge/releases/tag/v0.3.2)**
+8:I[742265555,["7202","static/chunks/7202-918ece5f09cfc949.js","2685","static/chunks/2685-a09054e107dbbbdb.js","7329","static/chunks/7329-bcfdbcbe7447e0e7.js","493","static/chunks/493-112b70e153447f93.js","4530","static/chunks/4530-cc55421c77e51676.js","7311","static/chunks/7311-ff32c6649a4ae630.js","1976","static/chunks/1976-5bd07dff06cd1dcb.js","2254","static/chunks/2254-617da35a03eabf0b.js","3185","static/chunks/app/layout-d1f11c10f540deb1.js"],"Providers"]
+9:I[460038278,["7202","static/chunks/7202-918ece5f09cfc949.js","2685","static/chunks/2685-a09054e107dbbbdb.js","3229","static/chunks/3229-620b5fc8596a0fb5.js","493","static/chunks/493-112b70e153447f93.js","4964","static/chunks/4964-662b515d40ca0e6b.js","7601","static/chunks/app/error-8358eb40044a2746.js"],"default"]
+b:I[610465538,["7202","static/chunks/7202-918ece5f09cfc949.js","2685","static/chunks/2685-a09054e107dbbbdb.js","7329","static/chunks/7329-bcfdbcbe7447e0e7.js","3229","static/chunks/3229-620b5fc8596a0fb5.js","3443","static/chunks/3443-ac17925cf21d34f5.js","7596","static/chunks/7596-504c4de850b32d11.js","493","static/chunks/493-112b70e153447f93.js","4530","static/chunks/4530-cc55421c77e51676.js","7311","static/chunks/7311-ff32c6649a4ae630.js","4964","static/chunks/4964-662b515d40ca0e6b.js","2180","static/chunks/2180-f3aa3222106dc50e.js","5538","static/chunks/5538-92cd9fcb4f0acc6c.js","9160","static/chunks/app/not-found-b60ab80ddf959a7f.js"],"AppShell"]
+c:I[10717286,["7202","static/chunks/7202-918ece5f09cfc949.js","2685","static/chunks/2685-a09054e107dbbbdb.js","7329","static/chunks/7329-bcfdbcbe7447e0e7.js","3229","static/chunks/3229-620b5fc8596a0fb5.js","3443","static/chunks/3443-ac17925cf21d34f5.js","7596","static/chunks/7596-504c4de850b32d11.js","493","static/chunks/493-112b70e153447f93.js","4530","static/chunks/4530-cc55421c77e51676.js","7311","static/chunks/7311-ff32c6649a4ae630.js","4964","static/chunks/4964-662b515d40ca0e6b.js","2180","static/chunks/2180-f3aa3222106dc50e.js","5538","static/chunks/5538-92cd9fcb4f0acc6c.js","9160","static/chunks/app/not-found-b60ab80ddf959a7f.js"],"default"]
+3:T2931,> **Current release: [v0.3.2](https://github.com/PastaPastaPasta/dash-forge/releases/tag/v0.3.2)**
 > ([release notes](releases/v0.3.2.md), [changelog](../CHANGELOG.md)). It works on **mainnet** and
 > **testnet** (protocol 15 since 2026-11-25). Testnet stays the default network: pass
 > `--network mainnet`, or sign in with `dg auth login --network mainnet` to make mainnet your
@@ -219,72 +219,6 @@ cargo install --locked --path crates/git-remote-dash
 any older `dg` in `~/.local/bin`. A source build reports the version in `Cargo.toml`. To use
 mainnet, sign in with `dg auth login --network mainnet --wallet`, which records mainnet as the
 default for `dg` and `git`.
-
-## For maintainers: cutting a release
-
-1. Set `version` under `[workspace.package]` in `Cargo.toml` to the new version, and merge
-   that change to `master`. That PR runs the release pipeline as a dry run, because it
-   touches `Cargo.toml`. Make sure all six targets are green.
-2. Tag the merge commit `v<version>` and push the tag. `release.yml` then does the rest:
-   it builds all six targets (the five above and the Windows zip) from scratch (no build cache), runs `install.sh` against the
-   built archives, writes `SHA256SUMS`, attests the files, and publishes the release with
-   generated notes: the install and verify commands, the web app's CID, a "Networks" block
-   (the contract groups the binaries embed, read from `forge-contracts/deployments/` at the tag,
-   as `dg --version` prints them) and, if `docs/releases/v<version>.md` exists, a link to it.
-   The run fails before anything is published in two cases: the tag does not match the
-   `Cargo.toml` version, or the tagged commit is not on `master`.
-3. **Approve three times.** Three jobs use the protected `release` environment, and each
-   waits for a reviewer: `attest + publish` (the GitHub Release), then, after it succeeds,
-   `push forge-relay image` (pushes `ghcr.io/<owner>/forge-relay:<version>`, and `:latest`
-   for a non-pre-release, built from the checksummed musl archive) and
-   `push forge-gateway image` (pushes `ghcr.io/<owner>/forge-gateway:<version>`, and
-   `:latest` for a non-pre-release, built from the tagged source, with a build provenance
-   attestation stored next to it; its job summary prints the digest to deploy by, see
-   [Deploy a release](hosting/forge-gateway.md#deploy-a-release)). Approving only the first
-   publishes the release without the images; the image jobs can be approved later from the
-   same run. After the first push of each image, make the package public (owner, once:
-   GitHub → Packages → forge-relay / forge-gateway → Package settings → Change visibility):
-   ghcr creates new packages private, so `docker pull` and `gh attestation verify oci://…`
-   fail for everyone else until then.
-4. **Record the web app on Forge (owner, by hand).** The release also carries the web app's
-   reproducible IPFS build (`forge-web-<version>.car` and `.cid`, built on two runners that
-   must agree). Writing the matching Forge release on Forge's own mirror needs the owner's
-   Platform identity, which CI never holds: reproduce the CID locally and run
-   `dg release create` with the two files, as
-   [Verify the app you loaded](guides/verify-the-app.md#for-maintainers-publishing-the-forge-release)
-   shows.
-
-**If the run fails on a flake, re-run the failed jobs first.** On the tag's run page,
-"Re-run failed jobs" repeats only what failed (a dropped crates connection, a macOS runner
-timeout) and keeps the built archives. Do that before anything else.
-
-**Emergency release without the web CAR.** A fix to `dg` must not wait on the web app's
-IPFS build. If the `web app (IPFS)` job keeps failing and the fix cannot wait, a maintainer
-can run the release without it: Actions → Release → Run workflow, on the `v<version>` tag,
-with `dry_run` off and `skip_ipfs` on (`gh workflow run release.yml --ref v<version> -f
-dry_run=false -f skip_ipfs=true`). It publishes the binaries, `SHA256SUMS` and the images as
-usual, behind the same approvals, but no `forge-web-<version>.*` files, and the release notes
-say that this release has no web app build. A dispatch runs the tag's own copy of the
-workflow, so the tag must have been cut after `skip_ipfs` was added. A tag push never skips
-the web build. Do not use this for a flake: re-run it first. Ship the web CAR with the next
-release, and do not record a Forge release for the web app of a tag that has none.
-
-The dry run also runs on a PR that touches `Cargo.toml`, `Cargo.lock`, `rust-toolchain.toml`,
-a crate's `Cargo.toml` or `build.rs`, `install.sh`, `build-support/`, the gateway Dockerfile, `release.yml` or
-`web-ipfs.yml`. A PR that changes only crate source does not trigger it: the six-platform build
-takes about an hour, so after a merge to `master` that touches `crates/` or any of those files
-the same dry run builds every target. It builds and packages every target and uploads the
-archives as workflow artifacts. It never attests anything or creates a release. Once
-`release.yml` is on `master`, you can also
-start one by hand: `gh workflow run release.yml --ref <branch> -f dry_run=true`.
-
-**One-time repository setup (admin).** The workflow only publishes from `master` commits,
-but the tag itself and the `release` environment are protected in the repository settings:
-
-- Settings → Environments → `release`: add required reviewers, and a deployment rule that
-  allows only tags matching `v*`.
-- Settings → Rules → Rulesets: a tag ruleset for `v*` that restricts creating, updating
-  and deleting those tags to maintainers.
 5:["slug","install","d"]
 7:T704,(function(){
   if(location.hash.indexOf('#kubo=')===0){
@@ -334,16 +268,21 @@ but the tag itself and the `release` environment are protected in the repository
     clearBusy();
   };
   window[KEY] = state;
-})();a:T16b3,(function(){var expand=function (pathname, base, reserved) {
+})();a:T1792,(function(){var expand=function (pathname, base, reserved) {
   var p = pathname;
   if (base) {
     if (p !== base && p.indexOf(base + '/') !== 0) return null;
     p = p.slice(base.length);
   }
   var parts = p.split('/').filter(function (s) { return s !== ''; });
-  if (parts.length < 2) return null;
+  if (!parts.length) return null;
   var dec = function (s) { try { return decodeURIComponent(s); } catch (e) { return null; } };
-  var owner = dec(parts[0]), name = dec(parts[1]);
+  var owner = dec(parts[0]);
+  if (parts.length === 1) {
+    return owner !== null && reserved.indexOf(owner.toLowerCase()) < 0 && /^[A-Za-z0-9][A-Za-z0-9-]*(\.dash)?$/i.test(owner)
+      ? base + '/u/?name=' + encodeURIComponent(owner) : null;
+  }
+  var name = dec(parts[1]);
   if (owner === null || name === null) return null;
   // `/github.com/<owner>/<repo>[/<rest>]` (or `/gh/…`): the page that finds that repo's Forge mirror.
   var host = owner.toLowerCase();
@@ -414,6 +353,6 @@ but the tag itself and the `release` environment are protected in the repository
   if ((kind === 'branches' || kind === 'tags' || kind === 'stargazers' || kind === 'compare' || kind === 'labels' || kind === 'milestones' || kind === 'security') && rest.length === 1) return q('/repo/' + kind + '/', []);
   if (kind === 'commit' && /^[0-9a-fA-F]{4,40}$/.test(arg)) return q('/repo/commit/', ['oid', arg.toLowerCase()]);
   return null;
-};var to=expand(location.pathname,"",[".well-known","_next","404","api","connect","docs","explore","favicon.ico","gh","github.com","icons","index","ipfs","ipns","licenses","login","manifest.webmanifest","mirror","networks","new","notifications","notify-sw.js","og.png","org","private","repo","robots.txt","settings","start","third-party-licenses.txt","u","wasm-sdk-licenses.txt"]);if(to){document.documentElement.setAttribute('data-short-url','1');location.replace(to+(location.search?'&'+location.search.slice(1):'')+location.hash);}})();0:["06187afeeb1d51e26bc36510698d873ccfcbac6d",[[["",{"children":["docs",{"children":[["slug","install","d"],{"children":["__PAGE__?{\"slug\":\"install\"}",{}]}]}]},"$undefined","$undefined",true],["",{"children":["docs",{"children":[["slug","install","d"],{"children":["__PAGE__",{},[["$L1",["$","$L2",null,{"slug":"install","title":"Installing Dash Forge","body":"$3"}],null],null],null]},[null,["$","$L4",null,{"parallelRouterKey":"children","segmentPath":["children","docs","children","$5","children"],"error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","notFoundStyles":"$undefined"}]],null]},[null,["$","$L4",null,{"parallelRouterKey":"children","segmentPath":["children","docs","children"],"error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","notFoundStyles":"$undefined"}]],null]},[[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/a82901d0db93a937.css","precedence":"next","crossOrigin":"$undefined"}]],["$","html",null,{"lang":"en","suppressHydrationWarning":true,"children":[["$","head",null,{"children":[["$","meta",null,{"httpEquiv":"Content-Security-Policy","content":"default-src 'self'; script-src 'self' 'wasm-unsafe-eval' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https: blob:; font-src 'self'; connect-src 'self' https: wss: http://127.0.0.1:* http://localhost:*; worker-src 'self' blob:; child-src 'self' blob:; object-src 'none'; form-action 'self'; base-uri 'self'"}],["$","meta",null,{"name":"referrer","content":"no-referrer"}],["$","link",null,{"rel":"manifest","href":"/manifest.webmanifest"}],["$","link",null,{"rel":"apple-touch-icon","href":"/icons/apple-touch-icon.png"}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"$7"}}]]}],["$","body",null,{"children":[["$","$L8",null,{"children":["$","$L4",null,{"parallelRouterKey":"children","segmentPath":["children"],"error":"$9","errorStyles":[],"errorScripts":[],"template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","script",null,{"dangerouslySetInnerHTML":{"__html":"$a"}}],["$","$Lb",null,{"children":["$","div",null,{"data-testid":"not-found","className":"mx-auto flex min-h-[50vh] max-w-md flex-col items-center justify-center text-center","children":[["$","h1",null,{"className":"text-xl","children":"Nothing here"}],["$","p",null,{"className":"mt-2 text-dense text-anvil-600 dark:text-anvil-300","children":["This page doesn't exist. Repo links look like ",["$","span",null,{"className":"font-mono","children":"/owner/name"}],"."]}],["$","div",null,{"className":"mt-5 flex flex-wrap items-center justify-center gap-2.5","children":[["$","$Lc",null,{"href":"/","className":"inline-flex items-center justify-center gap-1.5 rounded-md font-medium transition-colors disabled:pointer-events-none disabled:opacity-50 whitespace-nowrap bg-forge-700 text-white hover:bg-forge-800 dark:bg-forge-700 dark:hover:bg-forge-800 h-9 px-3.5 text-dense coarse:h-auto coarse:min-h-11 coarse:min-w-11","children":"Go home"}],["$","$Lc",null,{"href":"/explore/","className":"inline-flex items-center justify-center gap-1.5 rounded-md font-medium transition-colors disabled:pointer-events-none disabled:opacity-50 whitespace-nowrap border border-anvil-300 bg-transparent text-anvil-800 hover:bg-anvil-100 dark:border-anvil-700 dark:text-anvil-100 dark:hover:bg-anvil-800 h-9 px-3.5 text-dense coarse:h-auto coarse:min-h-11 coarse:min-w-11","children":"Explore repos"}]]}]]}]}]],"notFoundStyles":[]}]}],null]}]]}]],null],null],["$Ld",null]]]]
+};var to=expand(location.pathname,"",[".well-known","_next","404","api","connect","docs","explore","favicon.ico","gh","github.com","icons","index","ipfs","ipns","licenses","login","manifest.webmanifest","mirror","networks","new","notifications","notify-sw.js","og.png","org","private","repo","robots.txt","settings","start","third-party-licenses.txt","u","wasm-sdk-licenses.txt"]);if(to){document.documentElement.setAttribute('data-short-url','1');location.replace(to+(location.search?'&'+location.search.slice(1):'')+location.hash);}})();0:["bfbc51a23ade918a5c1babbfa25510aefe2879ab",[[["",{"children":["docs",{"children":[["slug","install","d"],{"children":["__PAGE__?{\"slug\":\"install\"}",{}]}]}]},"$undefined","$undefined",true],["",{"children":["docs",{"children":[["slug","install","d"],{"children":["__PAGE__",{},[["$L1",["$","$L2",null,{"slug":"install","title":"Installing Dash Forge","body":"$3"}],null],null],null]},[null,["$","$L4",null,{"parallelRouterKey":"children","segmentPath":["children","docs","children","$5","children"],"error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","notFoundStyles":"$undefined"}]],null]},[null,["$","$L4",null,{"parallelRouterKey":"children","segmentPath":["children","docs","children"],"error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","notFoundStyles":"$undefined"}]],null]},[[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/css/a82901d0db93a937.css","precedence":"next","crossOrigin":"$undefined"}]],["$","html",null,{"lang":"en","suppressHydrationWarning":true,"children":[["$","head",null,{"children":[["$","meta",null,{"httpEquiv":"Content-Security-Policy","content":"default-src 'self'; script-src 'self' 'wasm-unsafe-eval' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https: blob:; font-src 'self'; connect-src 'self' https: wss: http://127.0.0.1:* http://localhost:*; worker-src 'self' blob:; child-src 'self' blob:; object-src 'none'; form-action 'self'; base-uri 'self'"}],["$","meta",null,{"name":"referrer","content":"no-referrer"}],["$","link",null,{"rel":"manifest","href":"/manifest.webmanifest"}],["$","link",null,{"rel":"apple-touch-icon","href":"/icons/apple-touch-icon.png"}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"$7"}}]]}],["$","body",null,{"children":[["$","$L8",null,{"children":["$","$L4",null,{"parallelRouterKey":"children","segmentPath":["children"],"error":"$9","errorStyles":[],"errorScripts":[],"template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","script",null,{"dangerouslySetInnerHTML":{"__html":"$a"}}],["$","$Lb",null,{"children":["$","div",null,{"data-testid":"not-found","className":"mx-auto flex min-h-[50vh] max-w-md flex-col items-center justify-center text-center","children":[["$","h1",null,{"className":"text-xl","children":"Nothing here"}],["$","p",null,{"className":"mt-2 text-dense text-anvil-600 dark:text-anvil-300","children":["This page doesn't exist. Repo links look like ",["$","span",null,{"className":"font-mono","children":"/owner/name"}],"."]}],["$","div",null,{"className":"mt-5 flex flex-wrap items-center justify-center gap-2.5","children":[["$","$Lc",null,{"href":"/","className":"inline-flex items-center justify-center gap-1.5 rounded-md font-medium transition-colors disabled:pointer-events-none disabled:opacity-50 whitespace-nowrap bg-forge-700 text-white hover:bg-forge-800 dark:bg-forge-700 dark:hover:bg-forge-800 h-9 px-3.5 text-dense coarse:h-auto coarse:min-h-11 coarse:min-w-11","children":"Go home"}],["$","$Lc",null,{"href":"/explore/","className":"inline-flex items-center justify-center gap-1.5 rounded-md font-medium transition-colors disabled:pointer-events-none disabled:opacity-50 whitespace-nowrap border border-anvil-300 bg-transparent text-anvil-800 hover:bg-anvil-100 dark:border-anvil-700 dark:text-anvil-100 dark:hover:bg-anvil-800 h-9 px-3.5 text-dense coarse:h-auto coarse:min-h-11 coarse:min-w-11","children":"Explore repos"}]]}]]}]}]],"notFoundStyles":[]}]}],null]}]]}]],null],null],["$Ld",null]]]]
 d:[["$","meta","0",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","1",{"name":"theme-color","media":"(prefers-color-scheme: light)","content":"#fafaf9"}],["$","meta","2",{"name":"theme-color","media":"(prefers-color-scheme: dark)","content":"#0f0d0c"}],["$","meta","3",{"charSet":"utf-8"}],["$","title","4",{"children":"Dash Forge"}],["$","meta","5",{"name":"description","content":"Git hosting with no server, on Dash Platform. Your browser verifies every branch and file it shows."}],["$","meta","6",{"name":"application-name","content":"Dash Forge"}],["$","meta","7",{"property":"og:title","content":"Dash Forge: a git forge with no server to trust"}],["$","meta","8",{"property":"og:description","content":"Git hosting with no server, on Dash Platform. Your browser verifies every branch and file it shows."}],["$","meta","9",{"property":"og:site_name","content":"Dash Forge"}],["$","meta","10",{"property":"og:image","content":"https://testnet-forge.dashhq.org/og.png"}],["$","meta","11",{"property":"og:image:width","content":"1200"}],["$","meta","12",{"property":"og:image:height","content":"630"}],["$","meta","13",{"property":"og:image:alt","content":"Dash Forge: a git forge with no server to trust."}],["$","meta","14",{"property":"og:type","content":"website"}],["$","meta","15",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","16",{"name":"twitter:title","content":"Dash Forge: a git forge with no server to trust"}],["$","meta","17",{"name":"twitter:description","content":"Git hosting with no server, on Dash Platform. Your browser verifies every branch and file it shows."}],["$","meta","18",{"name":"twitter:image","content":"https://testnet-forge.dashhq.org/og.png"}]]
 1:null
