@@ -4936,7 +4936,7 @@ THE SOFTWARE.
 
 --------------------------------------------------------------------------------
 
-@noble/curves 2.4.0 (MIT)
+@noble/curves 2.5.0 (MIT)
 https://paulmillr.com/noble/
 
 The MIT License (MIT)
@@ -4963,7 +4963,7 @@ THE SOFTWARE.
 
 --------------------------------------------------------------------------------
 
-@noble/hashes 2.4.0 (MIT)
+@noble/hashes 2.5.0 (MIT)
 https://paulmillr.com/noble/
 
 The MIT License (MIT)
@@ -6983,7 +6983,7 @@ SOFTWARE.
 
 --------------------------------------------------------------------------------
 
-fflate 0.8.3 (MIT)
+fflate 0.8.4 (MIT)
 https://101arrowz.github.io/fflate
 
 MIT License
@@ -8579,7 +8579,7 @@ THE SOFTWARE.
 
 --------------------------------------------------------------------------------
 
-js-yaml 4.3.2 (MIT)
+js-yaml 4.3.3 (MIT)
 https://github.com/nodeca/js-yaml#readme
 
 (The MIT License)
